@@ -1,0 +1,21 @@
+[skip] track_bed_rails_HC030-3: 0x37d171ddc201898a3060cec93fbeecbf14ca16a392e11596661edd1e6f12c7e4
+[skip] check_bed_rails_HC030-3: 0xdc8772ebe53de875008c6e04f239b4da3eb6ce341f42a7cdb2776b9a1a04bf23
+[skip] track_bed_rails_XT016_related_recall: 0x3da9ec25c26ecc895074188b7160e31122410cfe9d51c8d33e4e84b07e96bddc
+[skip] check_bed_rails_XT016: 0xef8e48456f784ae10bc377ff71fa94afffe77777e1ae1cb064b69486f14aab98
+[skip] track_detectors_KH158: 0x6c2302e7dec80747f70e64f363aea730c5a4fba01a2fa7ca25da9ba620a393d7
+[skip] check_detectors_KH158: 0xcf1255a1275f9a66eb7aa42b93b3072cd3b6070e457512284004ed640f14f14f
+[skip] track_cpsc_index_page: 0xab4086669d6a9bb3c4988b6b86521344bb9a18e604d12aee8be149bc6605ab9a
+[skip] check_cpsc_index_page: 0x6329688695366a0cab7cfdf85cd388636f6d868023642632321586010e649cc7
+[resume] non_official_host_must_revert: 0xa425b86c8c667a5cf89472743c19f088d22e800c19dd1fac539e37c0708d5eb0
+[skip] track_bed_rails_HC030-3: 0x37d171ddc201898a3060cec93fbeecbf14ca16a392e11596661edd1e6f12c7e4
+[skip] check_bed_rails_HC030-3: 0xdc8772ebe53de875008c6e04f239b4da3eb6ce341f42a7cdb2776b9a1a04bf23
+[skip] track_bed_rails_XT016_related_recall: 0x3da9ec25c26ecc895074188b7160e31122410cfe9d51c8d33e4e84b07e96bddc
+[skip] check_bed_rails_XT016: 0xef8e48456f784ae10bc377ff71fa94afffe77777e1ae1cb064b69486f14aab98
+[skip] track_detectors_KH158: 0x6c2302e7dec80747f70e64f363aea730c5a4fba01a2fa7ca25da9ba620a393d7
+[skip] check_detectors_KH158: 0xcf1255a1275f9a66eb7aa42b93b3072cd3b6070e457512284004ed640f14f14f
+[skip] track_cpsc_index_page: 0xab4086669d6a9bb3c4988b6b86521344bb9a18e604d12aee8be149bc6605ab9a
+[skip] check_cpsc_index_page: 0x6329688695366a0cab7cfdf85cd388636f6d868023642632321586010e649cc7
+[resume] non_official_host_must_revert: 0xa425b86c8c667a5cf89472743c19f088d22e800c19dd1fac539e37c0708d5eb0
+  0xa425b86c8c667a5cf89472743c19f088d22e800c19dd1fac539e37c0708d5eb0 finalized/accepted MAJORITY_AGREE exec=ERROR votes=['agree', 'agree', 'agree', 'idle', 'idle'] err=[EXPECTED] example.com is not an allow-listed official recall host
+[send] recheck_within_24h_must_revert
+  0x016f3ff4508b1f7101687a7489a75d9cb31d753b4649ffa2bdd32411da2a3d3c decided/accepted MAJORITY_AGREE exec=ERROR votes=['agree', 'agree', 'agree', 'idle', 'idle'] err=[EXPECTED] one check per 24 h; next after 2026-12-01T17:36:52Z

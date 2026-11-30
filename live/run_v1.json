@@ -1,0 +1,299 @@
+{
+ "steps": [
+  {
+   "step": "deploy_recall_watch",
+   "role": "owner",
+   "tx": "0x80d6c0b406d92bc5bd26863c8db86d83885d39e6c4f390e76e50a0767cf31ce6",
+   "sent_at": "2026-11-30T17:36:26Z",
+   "status": "decided/accepted",
+   "result": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "fee_paid_wei": "100000000000010352",
+   "explorer": "https://explorer-studio.genlayer.com/tx/0x80d6c0b406d92bc5bd26863c8db86d83885d39e6c4f390e76e50a0767cf31ce6"
+  },
+  {
+   "step": "track_bed_rails_HC030-3",
+   "role": "buyer",
+   "tx": "0x37d171ddc201898a3060cec93fbeecbf14ca16a392e11596661edd1e6f12c7e4",
+   "sent_at": "2026-11-30T17:36:41Z",
+   "status": "decided/accepted",
+   "result": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "error": null,
+   "fee_paid_wei": "100000000000010352",
+   "explorer": "https://explorer-studio.genlayer.com/tx/0x37d171ddc201898a3060cec93fbeecbf14ca16a392e11596661edd1e6f12c7e4"
+  },
+  {
+   "step": "check_bed_rails_HC030-3",
+   "role": "buyer",
+   "tx": "0xdc8772ebe53de875008c6e04f239b4da3eb6ce341f42a7cdb2776b9a1a04bf23",
+   "sent_at": "2026-11-30T17:36:55Z",
+   "status": "decided/accepted",
+   "result": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "fee_paid_wei": "100000000000033882",
+   "explorer": "https://explorer-studio.genlayer.com/tx/0xdc8772ebe53de875008c6e04f239b4da3eb6ce341f42a7cdb2776b9a1a04bf23"
+  },
+  {
+   "step": "track_bed_rails_XT016_related_recall",
+   "role": "buyer",
+   "tx": "0x3da9ec25c26ecc895074188b7160e31122410cfe9d51c8d33e4e84b07e96bddc",
+   "sent_at": "2026-11-30T17:37:15Z",
+   "status": "decided/accepted",
+   "result": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "fee_paid_wei": "100000000000010352",
+   "explorer": "https://explorer-studio.genlayer.com/tx/0x3da9ec25c26ecc895074188b7160e31122410cfe9d51c8d33e4e84b07e96bddc"
+  },
+  {
+   "step": "check_bed_rails_XT016",
+   "role": "buyer",
+   "tx": "0xef8e48456f784ae10bc377ff71fa94afffe77777e1ae1cb064b69486f14aab98",
+   "sent_at": "2026-11-30T17:37:29Z",
+   "status": "decided/accepted",
+   "result": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "fee_paid_wei": "100000000000033882",
+   "explorer": "https://explorer-studio.genlayer.com/tx/0xef8e48456f784ae10bc377ff71fa94afffe77777e1ae1cb064b69486f14aab98"
+  },
+  {
+   "step": "track_detectors_KH158",
+   "role": "buyer",
+   "tx": "0x6c2302e7dec80747f70e64f363aea730c5a4fba01a2fa7ca25da9ba620a393d7",
+   "sent_at": "2026-11-30T17:38:11Z",
+   "status": "decided/accepted",
+   "result": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "fee_paid_wei": "100000000000010352",
+   "explorer": "https://explorer-studio.genlayer.com/tx/0x6c2302e7dec80747f70e64f363aea730c5a4fba01a2fa7ca25da9ba620a393d7"
+  },
+  {
+   "step": "check_detectors_KH158",
+   "role": "buyer",
+   "tx": "0xcf1255a1275f9a66eb7aa42b93b3072cd3b6070e457512284004ed640f14f14f",
+   "sent_at": "2026-11-30T17:38:29Z",
+   "status": "decided/accepted",
+   "result": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "fee_paid_wei": "100000000000033882",
+   "explorer": "https://explorer-studio.genlayer.com/tx/0xcf1255a1275f9a66eb7aa42b93b3072cd3b6070e457512284004ed640f14f14f"
+  },
+  {
+   "step": "track_cpsc_index_page",
+   "role": "buyer",
+   "tx": "0xab4086669d6a9bb3c4988b6b86521344bb9a18e604d12aee8be149bc6605ab9a",
+   "sent_at": "2026-11-30T17:39:00Z",
+   "status": "decided/accepted",
+   "result": "MAJORITY_AGREE",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "error": null,
+   "fee_paid_wei": "100000000000010352",
+   "explorer": "https://explorer-studio.genlayer.com/tx/0xab4086669d6a9bb3c4988b6b86521344bb9a18e604d12aee8be149bc6605ab9a"
+  },
+  {
+   "step": "check_cpsc_index_page",
+   "role": "buyer",
+   "tx": "0x6329688695366a0cab7cfdf85cd388636f6d868023642632321586010e649cc7",
+   "sent_at": "2026-11-30T17:39:11Z",
+   "status": "decided/accepted",
+   "result": "NO_MAJORITY",
+   "execution": "ERROR",
+   "votes": [],
+   "error": null,
+   "fee_paid_wei": "100000000000033882",
+   "explorer": "https://explorer-studio.genlayer.com/tx/0x6329688695366a0cab7cfdf85cd388636f6d868023642632321586010e649cc7"
+  },
+  {
+   "step": "non_official_host_must_revert",
+   "role": "buyer",
+   "tx": "0xa425b86c8c667a5cf89472743c19f088d22e800c19dd1fac539e37c0708d5eb0",
+   "sent_at": "2026-11-30T17:39:23Z",
+   "status": "finalized/accepted",
+   "result": "MAJORITY_AGREE",
+   "execution": "ERROR",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": "[EXPECTED] example.com is not an allow-listed official recall host",
+   "fee_paid_wei": "100000000000010352",
+   "explorer": "https://explorer-studio.genlayer.com/tx/0xa425b86c8c667a5cf89472743c19f088d22e800c19dd1fac539e37c0708d5eb0"
+  },
+  {
+   "step": "recheck_within_24h_must_revert",
+   "role": "buyer",
+   "tx": "0x016f3ff4508b1f7101687a7489a75d9cb31d753b4649ffa2bdd32411da2a3d3c",
+   "sent_at": "2026-11-30T19:48:02Z",
+   "status": "decided/accepted",
+   "result": "MAJORITY_AGREE",
+   "execution": "ERROR",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": "[EXPECTED] one check per 24 h; next after 2026-12-01T17:36:52Z",
+   "fee_paid_wei": "100000000000010352",
+   "explorer": "https://explorer-studio.genlayer.com/tx/0x016f3ff4508b1f7101687a7489a75d9cb31d753b4649ffa2bdd32411da2a3d3c"
+  }
+ ],
+ "reads": {
+  "entry_1_bed_rails_HC030-3": {
+   "changed_at": "2026-11-30T17:36:52Z",
+   "checks": 1,
+   "created_at": "2026-11-30T17:36:39Z",
+   "creator": "0x710E5beb94c53e4490dB7DeD50A02408CBd5A307",
+   "id": 1,
+   "last_check": "2026-11-30T17:36:52Z",
+   "last_status": "RECALL",
+   "listed": true,
+   "model": "HC030-3",
+   "remedy": "REFUND",
+   "url": "https://www.cpsc.gov/Recalls/2027/YiHe-US-Recalls-Easymake-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+   "verdict": "RECALLED"
+  },
+  "entry_1_check_detail": {
+   "at": "2026-11-30T17:36:52Z",
+   "detail": {
+    "chars": 2246,
+    "hazard": "serious entrapment hazard and risk of death by asphyxiation",
+    "recall_number": "27-106",
+    "remedy_quote": "contact YiHe-US for a full refund",
+    "status_quote": "YiHe-US Recalls Easymake Bed Rails"
+   },
+   "record": {
+    "listed": true,
+    "remedy": "REFUND",
+    "status": "RECALL"
+   }
+  },
+  "entry_2_XT016_only_in_related_recalls": {
+   "changed_at": "2026-11-30T17:37:28Z",
+   "checks": 1,
+   "created_at": "2026-11-30T17:37:14Z",
+   "creator": "0x710E5beb94c53e4490dB7DeD50A02408CBd5A307",
+   "id": 2,
+   "last_check": "2026-11-30T17:37:28Z",
+   "last_status": "RECALL",
+   "listed": false,
+   "model": "XT016",
+   "remedy": "REFUND",
+   "url": "https://www.cpsc.gov/Recalls/2027/YiHe-US-Recalls-Easymake-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+   "verdict": "NOT_LISTED"
+  },
+  "entry_3_detectors_KH158": {
+   "changed_at": "2026-11-30T17:38:28Z",
+   "checks": 1,
+   "created_at": "2026-11-30T17:38:10Z",
+   "creator": "0x710E5beb94c53e4490dB7DeD50A02408CBd5A307",
+   "id": 3,
+   "last_check": "2026-11-30T17:38:28Z",
+   "last_status": "RECALL",
+   "listed": true,
+   "model": "KH158",
+   "remedy": "REPLACE",
+   "url": "https://www.cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO",
+   "verdict": "RECALLED"
+  },
+  "entry_4_index_page": {
+   "changed_at": "",
+   "checks": 0,
+   "created_at": "2026-11-30T17:38:59Z",
+   "creator": "0x710E5beb94c53e4490dB7DeD50A02408CBd5A307",
+   "id": 4,
+   "last_check": "",
+   "last_status": "",
+   "listed": false,
+   "model": "KH158",
+   "remedy": "",
+   "url": "https://www.cpsc.gov/Recalls",
+   "verdict": "UNKNOWN"
+  },
+  "is_recalled_1": true,
+  "remedy_1": "REFUND",
+  "is_recalled_2": false,
+  "remedy_3": "REPLACE"
+ },
+ "network": "Genlayer Studio Network",
+ "roles": {
+  "owner": "0x7DA9a7527849c6C970bF5f6225d526F2e8E1C6c9",
+  "buyer": "0x710E5beb94c53e4490dB7DeD50A02408CBd5A307"
+ },
+ "funded_owner": true,
+ "funded_buyer": true,
+ "deploy_recall_watch_address": "0x643eB9a46Ac3beE86bBf6dAeb1Ce9c3b52edda50",
+ "contracts": {
+  "deploy_recall_watch": {
+   "address": "0x643eB9a46Ac3beE86bBf6dAeb1Ce9c3b52edda50",
+   "explorer": "https://explorer-studio.genlayer.com/address/0x643eB9a46Ac3beE86bBf6dAeb1Ce9c3b52edda50"
+  }
+ },
+ "finished_at": "2026-11-30T19:48:13Z"
+}
